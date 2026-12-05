@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Icon helper. Usage: <svg class="ic w-5 h-5"><use href="#i-name"/></svg> */
+.ic {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+@theme {
+    --color-brand-50: #eef2ff;
+    --color-brand-100: #e0e7ff;
+    --color-brand-500: #6366f1;
+    --color-brand-600: #4f46e5;
+    --color-brand-700: #4338ca;
+}
